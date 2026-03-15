@@ -1,0 +1,3 @@
+name,age,country,weapon_code,weapon_name,purchase_price,certificate_id,signature
+Faqih,20,Indonesia,W001,Bayonet,1200,035ae9e1-2033-11f1-add3-e0d11a44b86c,3b5282ba73967ebda8bd0c7612c4ec857574b3df1908f135afab0060d1cb5f15
+Leon,49,Amerika,W033,FAMAS,2250,8270a043-2039-11f1-ab34-e0d11a44b86c,fae4cc860ae0bd31fb5e9e0b7a9ede8629e4205a022b296380e91ec58ec79711

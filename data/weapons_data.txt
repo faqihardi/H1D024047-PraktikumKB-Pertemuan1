@@ -1,0 +1,42 @@
+code,name,category,type,price,damage,weight,stock
+W001,Bayonet,melee,knife,1200,55,0.5,6
+W002,Butterfly Knife,melee,knife,1500,60,0.4,4
+W003,Karambit,melee,knife,1700,60,0.3,3
+W004,Huntsman Knife,melee,knife,1400,58,0.6,5
+W005,Survival Knife,melee,knife,1100,55,0.7,6
+W006,Axe,melee,axe,900,65,1.2,7
+W007,Hammer,melee,hammer,800,62,1.3,6
+W008,Glock-18,pistols,pistol,400,28,0.6,15
+W009,USP-S,pistols,pistol,500,32,0.7,12
+W010,P2000,pistols,pistol,450,30,0.7,10
+W011,P250,pistols,pistol,600,38,0.8,10
+W012,Five-SeveN,pistols,pistol,650,35,0.7,9
+W013,Desert Eagle,pistols,pistol,900,70,1.1,6
+W014,TEC-9,pistols,pistol,550,33,0.8,8
+W015,Dual Berettas,pistols,pistol,700,34,1.0,7
+W016,CZ75-Auto,pistols,pistol,600,31,0.9,6
+W017,R8 Revolver,pistols,revolver,950,80,1.2,4
+W018,MAC-10,smg,smg,1050,29,2.8,10
+W019,MP5-SD,smg,smg,1500,30,2.6,8
+W020,MP7,smg,smg,1700,32,2.9,8
+W021,MP9,smg,smg,1250,30,2.7,9
+W022,P90,smg,smg,2350,26,3.0,6
+W023,PP-Bizon,smg,smg,1400,27,2.9,7
+W024,UMP-45,smg,smg,1700,36,3.1,8
+W025,MAG-7,shotgun,shotgun,1800,75,4.5,6
+W026,Nova,shotgun,shotgun,1200,70,4.2,7
+W027,Sawed-Off,shotgun,shotgun,1100,72,4.0,6
+W028,XM1014,shotgun,shotgun,2000,68,4.7,5
+W029,M249,machinegun,lmg,5200,35,7.5,3
+W030,Negev,machinegun,lmg,4700,32,7.8,3
+W031,AK-47,ar,assault_rifle,2700,36,3.8,8
+W032,AUG,ar,assault_rifle,3300,34,3.6,7
+W033,FAMAS,ar,assault_rifle,2250,33,3.5,6
+W034,Galil AR,ar,assault_rifle,2000,34,3.7,8
+W035,M4A1-S,ar,assault_rifle,3100,33,3.4,7
+W036,M4A4,ar,assault_rifle,3000,34,3.6,7
+W037,SG 553,ar,assault_rifle,3000,35,3.8,6
+W038,AWP,sniper,sniper_rifle,4750,115,6.5,4
+W039,G3SG1,sniper,auto_sniper,5000,80,6.8,3
+W040,SCAR-20,sniper,auto_sniper,5000,80,6.8,3
+W041,SSG 08,sniper,sniper_rifle,1700,88,5.2,6
